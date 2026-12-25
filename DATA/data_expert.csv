@@ -1,0 +1,46 @@
+item_id,title,sector,owner,status,priority_score,hours_taken,updated_date
+AI-101,Chatbot Reply Check,AI,Amina,Done,7,4,2026-12-01
+AI-102,Image Tag Cleanup,AI,Rami,Open,8,6,2026-12-02
+AI-103,Model Speed Test,AI,Noor,In Progress,9,8,2026-12-03
+AI-104,Prompt Safety Review,AI,Zaid,Done,8,5,2026-12-04
+AI-105,Training Data Check,AI,Lina,Open,6,3,2026-12-05
+AI-106,Voice Input Test,AI,Amina,Done,7,4,2026-12-06
+AI-107,Spam Filter Tune,AI,Rami,In Progress,8,7,2026-12-07
+AI-108,Search Rank Update,AI,Noor,Done,9,6,2026-12-08
+AI-109,Label Error Fix,AI,Zaid,Open,5,2,2026-12-09
+AI-110,Summary Length Check,AI,Lina,Done,6,3,2026-12-10
+AI-111,Bias Check Run,AI,Amina,Open,10,9,2026-12-11
+AI-112,Dataset Backup Save,AI,Rami,Done,7,3,2026-12-12
+AI-113,Token Usage Audit,AI,Noor,In Progress,8,5,2026-12-13
+AI-114,Auto Translate Test,AI,Zaid,Done,6,4,2026-12-14
+AI-115,Feedback Score Review,AI,Lina,Open,7,4,2026-12-15
+CYB-201,Login Attack Alert,Cybersecurity,Omar,Open,10,8,2026-12-01
+CYB-202,Password Rule Audit,Cybersecurity,Sara,Done,7,4,2026-12-02
+CYB-203,Firewall Port Check,Cybersecurity,Tariq,In Progress,8,6,2026-12-03
+CYB-204,Phishing Email Block,Cybersecurity,Hana,Done,9,3,2026-12-04
+CYB-205,Old App Patch,Cybersecurity,Yusuf,Open,6,5,2026-12-05
+CYB-206,VPN Access Review,Cybersecurity,Omar,Done,7,4,2026-12-06
+CYB-207,Malware Scan Run,Cybersecurity,Sara,In Progress,9,7,2026-12-07
+CYB-208,Admin Role Check,Cybersecurity,Tariq,Done,8,5,2026-12-08
+CYB-209,Data Leak Test,Cybersecurity,Hana,Open,10,9,2026-12-09
+CYB-210,SSL Cert Renew,Cybersecurity,Yusuf,Done,7,2,2026-12-10
+CYB-211,Suspicious IP Block,Cybersecurity,Omar,Open,9,6,2026-12-11
+CYB-212,Two Factor Check,Cybersecurity,Sara,Done,8,4,2026-12-12
+CYB-213,Backup Restore Test,Cybersecurity,Tariq,In Progress,9,7,2026-12-13
+CYB-214,API Key Rotate,Cybersecurity,Hana,Done,8,3,2026-12-14
+CYB-215,Device Lock Audit,Cybersecurity,Yusuf,Open,6,3,2026-12-15
+IT-301,WiFi Drop Fix,IT,Mina,Done,6,2,2026-12-01
+IT-302,Printer Setup Help,IT,Kareem,Open,4,1,2026-12-02
+IT-303,Email Sync Issue,IT,Dina,In Progress,7,4,2026-12-03
+IT-304,Backup Check Run,IT,Bilal,Done,8,5,2026-12-04
+IT-305,Laptop Update Task,IT,Rana,Open,5,3,2026-12-05
+IT-306,Server Disk Cleanup,IT,Mina,Done,8,4,2026-12-06
+IT-307,Zoom Audio Fix,IT,Kareem,Done,5,2,2026-12-07
+IT-308,Cloud Drive Quota,IT,Dina,Open,6,3,2026-12-08
+IT-309,Router Firmware Up,IT,Bilal,In Progress,9,6,2026-12-09
+IT-310,New User Account,IT,Rana,Done,4,1,2026-12-10
+IT-311,Monitor Cable Swap,IT,Mina,Open,3,1,2026-12-11
+IT-312,Database Slow Fix,IT,Kareem,In Progress,9,8,2026-12-12
+IT-313,Battery Replace,IT,Dina,Open,5,2,2026-12-13
+IT-314,Software License,IT,Bilal,Done,6,3,2026-12-14
+IT-315,Office Switch Check,IT,Rana,Done,7,4,2026-12-15
