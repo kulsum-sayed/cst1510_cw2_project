@@ -5,7 +5,7 @@
 **Track, filter, and ask AI questions about tasks across AI, Cybersecurity, and IT.**
 
 [![Python](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
-[![Streamlit](https://img.shields.io/badge/built%20with-Streamlit-ff4b4b.svg)]([https://streamlit.io/](https://cst1510-cw2-my.streamlit.app/))
+[![Streamlit](https://cst1510-cw2-my.streamlit.app/)
 [Demo Video](https://link-to-video)
 </div>
 
