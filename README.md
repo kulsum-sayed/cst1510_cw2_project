@@ -74,21 +74,10 @@ The app uses a custom **45-row CSV dataset** (`DATA/data_expert.csv`) with **15 
 **Prerequisites:** Python 3.11+ and Git.
 
 ```bash
-git clone [https://github.com/kulsum-sayed/CST1510_CW2.git](https://github.com/kulsum-sayed/CST1510_CW2.git)
-cd CST1510_CW2
+git clone https://github.com/kulsum-sayed/cst1510_cw2_project.git
+cd cst1510_cw2_project
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 python setup_db.py                 # load data_expert.csv into SQLite
 streamlit run main.py
-## Author
-
-**Kulsum Sayed** · [GitHub](https://github.com/kulsum-sayed)
-BSc Honours in Artificial Intelligence and Data Science, Middlesex University Dubai (CST1510).
-
-## Acknowledgements
-
-- **Data:** Custom 45-row dataset (`DATA/data_expert.csv`) covering AI, Cybersecurity, and IT tasks.
-- **Libraries & Tools:** [Streamlit](https://docs.streamlit.io/), [pandas](https://pandas.pydata.org/), [bcrypt](https://pypi.org/project/bcrypt/), [SQLite](https://www.sqlite.org/), and [requests](https://docs.python-requests.org/en/latest/).
-- **AI Chatbot API:** Powered by the [Groq API](https://console.groq.com/), with API keys kept safely in `.streamlit/secrets.toml` (`AI_API_KEY`).
-- **Generative AI Assistance:** AI tools were used for guidance, code explanations, debugging, theme styling, and documentation support while building this project.
