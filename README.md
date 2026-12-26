@@ -6,7 +6,6 @@
 
 [![Python](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
 **[Live App](https://cst1510-cw2-my.streamlit.app/)**
-[Demo Video](https://link-to-video)
 </div>
 
 ---
