@@ -1,7 +1,7 @@
 """
 records.py - Week 10: your API data, stored in the 'records' table.
 
-The records table is created from tech_repositories.csv.
+The records table is created from data_expert.csv.
 Each row can be found by its row_id (SQLite's built-in rowid).
 """
 
